@@ -16,7 +16,7 @@ El script lee un archivo de entrada con la información de los empleados, calcul
 * 'sueldos.txt': Archivo de origen con los datos de los empleados.
 * 'reporte_actualizado.txt': Archivo generado automáticamente por el script.
 
-## 🛠️ Requisitos de Entrada ('sueldos.txt')
+## Requisitos de Entrada ('sueldos.txt')
 
 Para que el script funcione, debes crear un archivo llamado 'sueldos.txt' en el mismo directorio con el formato 'ID - Sueldo Base - Horas Extras'. Ejemplo:
 
